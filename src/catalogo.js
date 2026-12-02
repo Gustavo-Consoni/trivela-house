@@ -4,7 +4,7 @@
 // A interface das páginas é feita com Alpine.js; aqui ficam só dados e formatação.
 
 // WhatsApp da loja (só dígitos, com DDI 55 e DDD), usado no botão da página do produto.
-const WHATSAPP = '5513991131555';
+const WHATSAPP = '5513992056734';
 
 // Este arquivo fica em trivela-house/src/; os dados ficam em trivela-house/dados/.
 const DADOS = new URL('../dados/', document.currentScript.src);
